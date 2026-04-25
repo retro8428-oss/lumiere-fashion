@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE — Fashion Minimalis</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome untuk ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       TOP BAR — Pengumuman promosi di bagian paling atas
+       ============================================================ -->
+  <div class="topbar">
+    <p>Gratis Ongkir untuk pembelian di atas Rp500.000 &nbsp;|&nbsp; Kode: <strong>LUMIERE50</strong></p>
+  </div>
+
+  <!-- ============================================================
+       HEADER & NAVIGASI UTAMA
+       ============================================================ -->
+  <header class="header">
+    <nav class="nav container">
+
+      <!-- Hamburger Menu (CSS-only, tanpa JS) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+
+      <!-- Logo -->
+      <a href="#" class="logo">LUMIÈRE</a>
+
+      <!-- Menu Navigasi Desktop -->
+      <ul class="nav-menu">
+        <li><a href="#koleksi">Koleksi</a></li>
+        <li><a href="#kategori">Kategori</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+      </ul>
+
+      <!-- Ikon Aksi Kanan -->
+      <div class="nav-actions">
+        <a href="#" class="nav-icon" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#" class="nav-icon" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+        <a href="#" class="nav-icon cart-icon" aria-label="Keranjang">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge">3</span>
+        </a>
+
+        <!-- Label hamburger (toggle) -->
+        <label for="nav-toggle" class="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+
+      <!-- Mobile Menu Dropdown (CSS-only) -->
+      <div class="mobile-menu">
+        <ul>
+          <li><a href="#koleksi">Koleksi</a></li>
+          <li><a href="#kategori">Kategori</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       HERO BANNER — Bagian promosi utama
+       ============================================================ -->
+  <section class="hero" id="koleksi">
+    <div class="hero-inner container">
+      <div class="hero-content">
+        <span class="hero-eyebrow">Koleksi Musim Ini</span>
+        <h1 class="hero-title">Ketenangan<br /><em>dalam Setiap</em><br />Helai Kain</h1>
+        <p class="hero-desc">Pakaian minimalis dirancang untuk mereka yang menghargai kesederhanaan sebagai bentuk keanggunan tertinggi.</p>
+        <div class="hero-cta-group">
+          <a href="#produk" class="btn btn-primary">Belanja Sekarang</a>
+          <a href="#koleksi" class="btn btn-ghost">Lihat Lookbook</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <!-- Placeholder gambar hero -->
+          <div class="hero-placeholder">
+            <svg viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="520" fill="#e8e2d9"/>
+              <ellipse cx="200" cy="160" rx="70" ry="80" fill="#c9bfb0"/>
+              <path d="M100 520 Q130 340 200 300 Q270 340 300 520Z" fill="#c9bfb0"/>
+              <text x="200" y="490" text-anchor="middle" fill="#9e927e" font-family="serif" font-size="13">Model Placeholder</text>
+            </svg>
+          </div>
+          <div class="hero-tag">New Arrival ✦</div>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number">2,400+</span>
+          <span class="stat-label">Pelanggan Puas</span>
+        </div>
+      </div>
+    </div>
+    <!-- Dekorasi garis -->
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- ============================================================
+       BRAND STRIP — Strip kepercayaan merek
+       ============================================================ -->
+  <div class="brand-strip">
+    <div class="container brand-strip-inner">
+      <span><i class="fa-solid fa-truck"></i> Gratis Ongkir</span>
+      <span><i class="fa-solid fa-rotate-left"></i> Retur 30 Hari</span>
+      <span><i class="fa-solid fa-shield-halved"></i> Pembayaran Aman</span>
+      <span><i class="fa-solid fa-headset"></i> CS 24/7</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FEATURED CATEGORIES — Grid kategori produk unggulan
+       ============================================================ -->
+  <section class="categories section" id="kategori">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Jelajahi</span>
+        <h2 class="section-title">Kategori Pilihan</h2>
+      </div>
+      <div class="category-grid">
+
+        <a href="#" class="category-card category-card--large">
+          <div class="category-img">
+            <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#ddd5c8"/>
+              <ellipse cx="150" cy="130" rx="55" ry="60" fill="#bfb4a5"/>
+              <path d="M60 400 Q90 240 150 210 Q210 240 240 400Z" fill="#bfb4a5"/>
+            </svg>
+          </div>
+          <div class="category-info">
+            <h3>Atasan</h3>
+            <span>48 Produk</span>
+          </div>
+        </a>
+
+        <a href="#" class="category-card">
+          <div class="category-img">
+            <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#e2dbd1"/>
+              <rect x="90" y="80" width="120" height="200" rx="4" fill="#c5bbad"/>
+              <rect x="70" y="280" width="70" height="100" rx="2" fill="#b5aa9c"/>
+              <rect x="160" y="280" width="70" height="100" rx="2" fill="#b5aa9c"/>
+            </svg>
+          </div>
+          <div class="category-info">
+            <h3>Celana</h3>
+            <span>32 Produk</span>
+          </div>
+        </a>
+
+        <a href="#" class="category-card">
+          <div class="category-img">
+            <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#d8d0c5"/>
+              <ellipse cx="150" cy="130" rx="55" ry="60" fill="#bfb4a5"/>
+              <path d="M60 400 Q80 300 100 260 L150 280 L200 260 Q220 300 240 400Z" fill="#bfb4a5"/>
+              <path d="M60 260 Q40 220 50 180 L100 200 Z" fill="#b0a595"/>
+              <path d="M240 260 Q260 220 250 180 L200 200 Z" fill="#b0a595"/>
+            </svg>
+          </div>
+          <div class="category-info">
+            <h3>Outer</h3>
+            <span>24 Produk</span>
+          </div>
+        </a>
+
+        <a href="#" class="category-card">
+          <div class="category-img">
+            <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#e8e2d9"/>
+              <ellipse cx="150" cy="200" rx="80" ry="60" fill="#c9bfb0"/>
+              <rect x="110" y="260" width="80" height="30" rx="15" fill="#b5aa9c"/>
+            </svg>
+          </div>
+          <div class="category-info">
+            <h3>Aksesori</h3>
+            <span>61 Produk</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRODUCT LISTING GRID — Grid produk utama
+       ============================================================ -->
+  <section class="products section" id="produk">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Terlaris</span>
+        <h2 class="section-title">Produk Unggulan</h2>
+        <a href="#" class="section-link">Lihat Semua <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <!-- Filter Tab (CSS-only) -->
+      <div class="filter-tabs">
+        <input type="radio" name="filter" id="filter-all" checked />
+        <label for="filter-all">Semua</label>
+        <input type="radio" name="filter" id="filter-baru" />
+        <label for="filter-baru">Terbaru</label>
+        <input type="radio" name="filter" id="filter-sale" />
+        <label for="filter-sale">Sale</label>
+        <input type="radio" name="filter" id="filter-best" />
+        <label for="filter-best">Best Seller</label>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Kartu Produk 1 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-badge badge--new">New</div>
+            <div class="product-img">
+              <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="380" fill="#ede8e1"/>
+                <ellipse cx="150" cy="110" rx="50" ry="55" fill="#c9bfb0"/>
+                <path d="M60 380 Q85 240 150 205 Q215 240 240 380Z" fill="#c9bfb0"/>
+              </svg>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Tambah ke Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="action-btn" aria-label="Lihat Cepat"><i class="fa-regular fa-eye"></i></button>
+            </div>
+            <button class="add-to-cart">+ Keranjang</button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Atasan</span>
+            <h3 class="product-name">Linen Oversized Shirt</h3>
+            <div class="product-price">
+              <span class="price-current">Rp 285.000</span>
+              <span class="price-original">Rp 380.000</span>
+              <span class="price-discount">-25%</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(128)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu Produk 2 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-badge badge--sale">Sale</div>
+            <div class="product-img">
+              <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="380" fill="#e4ddd4"/>
+                <rect x="100" y="70" width="100" height="180" rx="4" fill="#bfb4a5"/>
+                <rect x="80" y="250" width="60" height="110" rx="2" fill="#b0a595"/>
+                <rect x="160" y="250" width="60" height="110" rx="2" fill="#b0a595"/>
+              </svg>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Tambah ke Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="action-btn" aria-label="Lihat Cepat"><i class="fa-regular fa-eye"></i></button>
+            </div>
+            <button class="add-to-cart">+ Keranjang</button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Celana</span>
+            <h3 class="product-name">Wide Leg Trousers</h3>
+            <div class="product-price">
+              <span class="price-current">Rp 320.000</span>
+              <span class="price-original">Rp 450.000</span>
+              <span class="price-discount">-29%</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(89)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu Produk 3 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-img">
+              <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="380" fill="#ede8e1"/>
+                <ellipse cx="150" cy="110" rx="50" ry="55" fill="#c9bfb0"/>
+                <path d="M60 380 Q80 290 100 250 L150 270 L200 250 Q220 290 240 380Z" fill="#c9bfb0"/>
+                <path d="M60 250 Q35 200 45 155 L100 175 Z" fill="#b5a898"/>
+                <path d="M240 250 Q265 200 255 155 L200 175 Z" fill="#b5a898"/>
+              </svg>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Tambah ke Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="action-btn" aria-label="Lihat Cepat"><i class="fa-regular fa-eye"></i></button>
+            </div>
+            <button class="add-to-cart">+ Keranjang</button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Outer</span>
+            <h3 class="product-name">Cocoon Wool Blazer</h3>
+            <div class="product-price">
+              <span class="price-current">Rp 560.000</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(204)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu Produk 4 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-badge badge--best">Best</div>
+            <div class="product-img">
+              <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="380" fill="#e0dace"/>
+                <ellipse cx="150" cy="120" rx="55" ry="60" fill="#c9bfb0"/>
+                <path d="M70 380 Q95 250 150 220 Q205 250 230 380Z" fill="#c9bfb0"/>
+              </svg>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Tambah ke Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="action-btn" aria-label="Lihat Cepat"><i class="fa-regular fa-eye"></i></button>
+            </div>
+            <button class="add-to-cart">+ Keranjang</button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Atasan</span>
+            <h3 class="product-name">Silk Slip Top</h3>
+            <div class="product-price">
+              <span class="price-current">Rp 195.000</span>
+              <span class="price-original">Rp 250.000</span>
+              <span class="price-discount">-22%</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(317)</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /product-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BANNER PROMOSI TENGAH — Promosi musiman
+       ============================================================ -->
+  <section class="promo-banner section">
+    <div class="container">
+      <div class="promo-inner">
+        <div class="promo-text">
+          <span class="promo-eyebrow">Koleksi Eksklusif</span>
+          <h2>Up to <em>50% Off</em><br/>Koleksi Akhir Tahun</h2>
+          <p>Waktu terbatas. Dapatkan pilihan terbaik sebelum kehabisan.</p>
+          <a href="#" class="btn btn-primary">Klaim Penawaran</a>
+        </div>
+        <div class="promo-visual">
+          <div class="promo-circle"></div>
+          <svg class="promo-svg" viewBox="0 0 260 340" xmlns="http://www.w3.org/2000/svg">
+            <rect width="260" height="340" fill="transparent"/>
+            <ellipse cx="130" cy="100" rx="60" ry="65" fill="rgba(255,255,255,0.15)"/>
+            <path d="M40 340 Q70 210 130 175 Q190 210 220 340Z" fill="rgba(255,255,255,0.15)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEWSLETTER — Berlangganan email
+       ============================================================ -->
+  <section class="newsletter section" id="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <span class="section-label">Newsletter</span>
+          <h2 class="section-title">Dapatkan Inspirasi<br/>Setiap Minggu</h2>
+          <p>Bergabunglah dengan 12.000+ pelanggan dan dapatkan update koleksi terbaru, tips gaya, dan penawaran eksklusif.</p>
+        </div>
+        <div class="newsletter-form">
+          <!-- Gunakan label + checkbox untuk simulasi submit (CSS-only) -->
+          <div class="form-group">
+            <input type="email" placeholder="Alamat email kamu" class="form-input" />
+            <button class="btn btn-primary" type="button">Berlangganan</button>
+          </div>
+          <p class="form-note"><i class="fa-solid fa-lock"></i> Kami tidak pernah membagikan data kamu. Berhenti kapan saja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER — Informasi toko, media sosial, pembayaran
+       ============================================================ -->
+  <footer class="footer" id="tentang">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Kolom Brand -->
+        <div class="footer-col footer-brand">
+          <a href="#" class="logo footer-logo">LUMIÈRE</a>
+          <p>Fashion minimalis untuk jiwa modern yang menghargai keindahan dalam kesederhanaan.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Kolom Navigasi -->
+        <div class="footer-col">
+          <h4>Toko</h4>
+          <ul>
+            <li><a href="#">Koleksi Terbaru</a></li>
+            <li><a href="#">Best Seller</a></li>
+            <li><a href="#">Sale</a></li>
+            <li><a href="#">Lookbook</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bantuan</h4>
+          <ul>
+            <li><a href="#">Panduan Ukuran</a></li>
+            <li><a href="#">Kebijakan Retur</a></li>
+            <li><a href="#">Pengiriman</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Kontak -->
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope"></i> hello@lumiere.id</li>
+            <li><i class="fa-brands fa-whatsapp"></i> +62 812-3456-7890</li>
+            <li><i class="fa-solid fa-location-dot"></i> Jakarta Selatan, Indonesia</li>
+          </ul>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <!-- Metode Pembayaran -->
+      <div class="footer-payment">
+        <span>Metode Pembayaran:</span>
+        <div class="payment-icons">
+          <span class="payment-chip">VISA</span>
+          <span class="payment-chip">Mastercard</span>
+          <span class="payment-chip">GoPay</span>
+          <span class="payment-chip">OVO</span>
+          <span class="payment-chip">Dana</span>
+          <span class="payment-chip">QRIS</span>
+          <span class="payment-chip">BCA</span>
+          <span class="payment-chip">Mandiri</span>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>© 2025 LUMIÈRE. Semua hak dilindungi.</p>
+        <div class="footer-legal">
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat & Ketentuan</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
